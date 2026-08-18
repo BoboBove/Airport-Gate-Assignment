@@ -1,0 +1,8 @@
+SMDP solver summary
+===================
+|S| = 19683, |A| (arrival) = 9
+Iterations to convergence: 2
+Total wall time: 17.17s
+Average cost g*: 0.000003 (per minute)
+
+Optimal arrival policy: bus_stand=3.9% contact_gate=96.1%

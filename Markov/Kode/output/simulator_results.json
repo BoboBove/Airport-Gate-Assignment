@@ -1,0 +1,56 @@
+[
+  {
+    "policy": "fcfs_no_bus",
+    "semantics": "stack",
+    "n_arrivals": 114,
+    "n_conflicts": 23,
+    "n_bus": 0,
+    "mean_cost": 0.20175438596491227,
+    "total_cost": 23.0
+  },
+  {
+    "policy": "fcfs_no_bus",
+    "semantics": "bus",
+    "n_arrivals": 114,
+    "n_conflicts": 23,
+    "n_bus": 23,
+    "mean_cost": 0.26228070175438606,
+    "total_cost": 29.90000000000001
+  },
+  {
+    "policy": "smdp",
+    "semantics": "stack",
+    "n_arrivals": 114,
+    "n_conflicts": 0,
+    "n_bus": 23,
+    "mean_cost": 0.060526315789473664,
+    "total_cost": 6.899999999999998
+  },
+  {
+    "policy": "smdp",
+    "semantics": "bus",
+    "n_arrivals": 114,
+    "n_conflicts": 0,
+    "n_bus": 23,
+    "mean_cost": 0.060526315789473664,
+    "total_cost": 6.899999999999998
+  },
+  {
+    "policy": "historical",
+    "semantics": "stack",
+    "n_arrivals": 114,
+    "n_conflicts": 14,
+    "n_bus": 0,
+    "mean_cost": 0.12280701754385964,
+    "total_cost": 14.0
+  },
+  {
+    "policy": "historical",
+    "semantics": "bus",
+    "n_arrivals": 114,
+    "n_conflicts": 14,
+    "n_bus": 14,
+    "mean_cost": 0.15964912280701757,
+    "total_cost": 18.200000000000003
+  }
+]

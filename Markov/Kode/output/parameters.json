@@ -1,0 +1,19 @@
+{
+  "lambda_arr_per_min": 0.019945084533916618,
+  "mu_short_per_min": 0.020929592117744252,
+  "mu_long_per_min": 0.007615620483792312,
+  "alpha_short": 0.5,
+  "n_gates": 8,
+  "median_turnaround_min": 61.608333333333334,
+  "mean_turnaround_short_min": 47.77923976608188,
+  "mean_turnaround_long_min": 131.30906432748537,
+  "n_arrivals": 201,
+  "n_turnarounds_total": 184,
+  "n_turnarounds_active": 114,
+  "n_turnarounds_overnight": 70,
+  "active_cap_min": 240.0,
+  "ks_statistic": 0.13458658505749577,
+  "ks_pvalue": 0.0012763199713284358,
+  "pier": "D",
+  "horizon_days": 7
+}

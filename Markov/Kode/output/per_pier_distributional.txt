@@ -1,0 +1,22 @@
+Per-pier distributional analysis (CPH, 30 Mar - 5 Apr 2026)
+================================================================================================================
+pier   n_arr  n_act     lambda       mu_S       mu_L      q_S      q_L     KS_i     KS_S     KS_L     LN_S     LN_L
+                          /min       /min       /min                          p        p        p        p        p
+----------------------------------------------------------------------------------------------------------------
+A        953    707    0.09441    0.02483    0.01277   0.7918   0.8808   0.0000   0.0000   0.0000   0.0019   0.0000
+B        704    276    0.07158    0.02148    0.01057   0.7692   0.8714   0.0000   0.0000   0.0000   0.7216   0.0008
+C        282     67    0.02789    0.01987    0.00780   0.5840   0.7815   0.0546   0.0000   0.0000   0.7930   0.2474
+D        201    114    0.01995    0.02093    0.00762   0.4880   0.7237   0.0013   0.0000   0.0000   0.9578   0.5308
+E         72     22    0.00737    0.01813    0.00764   0.2891   0.4912   0.0426   0.0032   0.0240   0.9873   0.3675
+F        291      0    0.02881        nan        nan      nan      nan   0.0012      nan      nan      nan      nan
+================================================================================================================
+Column legend:
+  n_arr  = total ARR events at the pier
+  n_act  = active turnarounds (matched ARR-DEP, 10 min <= d <= 240 min)
+  lambda = inter-arrival rate (MLE = 1/mean), per minute
+  mu_S, mu_L = per-class turnaround rates (MLE), per minute
+  q_S = lambda/(lambda + mu_S),  q_L = lambda/(lambda + mu_L)
+  KS_i / KS_S / KS_L = KS p-value vs fitted Exp for inter-arrivals,
+                       short turnarounds, long turnarounds
+  LN_S / LN_L = KS p-value vs fitted LogNormal for short / long turnarounds
+p < 0.05 = model rejected at the 5% level.

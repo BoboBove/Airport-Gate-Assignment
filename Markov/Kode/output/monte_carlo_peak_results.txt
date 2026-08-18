@@ -1,0 +1,12 @@
+Peak-hour Monte Carlo: 1000 reps, 114 arrivals, lambda=0.0323, c_bus=0.3, c_conf=1.0
+
+SMDP:
+  mean_cost: 0.0020 [0.0000, 0.0079]
+  conflicts: 0.0 [0, 0]
+  bus:       0.7 [0, 3]
+
+FCFS:
+  mean_cost: 0.0085 [0.0000, 0.0342]
+  conflicts: 0.7 [0, 3]
+  bus:       0.7 [0, 3]
+

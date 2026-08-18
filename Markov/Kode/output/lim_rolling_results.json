@@ -1,0 +1,71 @@
+{
+  "c_bus": 0.3,
+  "mu_short": 0.020929592117744252,
+  "mu_long": 0.007615620483792312,
+  "n_arrivals": 114,
+  "results": [
+    {
+      "horizon_min": 60.0,
+      "n_arrivals": 114,
+      "n_conflicts": 0,
+      "n_bus": 0,
+      "total_cost": 0.0,
+      "mean_cost": 0.0,
+      "runtime_sec": 0.0019714832305908203,
+      "assignment_first10": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "horizon_min": 180.0,
+      "n_arrivals": 114,
+      "n_conflicts": 0,
+      "n_bus": 0,
+      "total_cost": 0.0,
+      "mean_cost": 0.0,
+      "runtime_sec": 0.0030362606048583984,
+      "assignment_first10": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "horizon_min": 360.0,
+      "n_arrivals": 114,
+      "n_conflicts": 0,
+      "n_bus": 0,
+      "total_cost": 0.0,
+      "mean_cost": 0.0,
+      "runtime_sec": 0.0069620609283447266,
+      "assignment_first10": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        0
+      ]
+    }
+  ]
+}

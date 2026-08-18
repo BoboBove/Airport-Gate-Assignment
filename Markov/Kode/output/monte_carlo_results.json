@@ -1,0 +1,26 @@
+{
+  "SMDP": {
+    "mean_cost_mean": 0.0001,
+    "mean_cost_p5": 0.0,
+    "mean_cost_p95": 0.0,
+    "mean_cost_std": 0.0007,
+    "conflicts_mean": 0.0,
+    "conflicts_p5": 0.0,
+    "conflicts_p95": 0.0,
+    "bus_mean": 0.0,
+    "bus_p5": 0.0,
+    "bus_p95": 0.0
+  },
+  "FCFS": {
+    "mean_cost_mean": 0.0005,
+    "mean_cost_p5": 0.0,
+    "mean_cost_p95": 0.0,
+    "mean_cost_std": 0.003,
+    "conflicts_mean": 0.0,
+    "conflicts_p5": 0.0,
+    "conflicts_p95": 0.0,
+    "bus_mean": 0.0,
+    "bus_p5": 0.0,
+    "bus_p95": 0.0
+  }
+}

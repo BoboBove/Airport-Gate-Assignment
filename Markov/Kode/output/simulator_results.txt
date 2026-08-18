@@ -1,0 +1,10 @@
+Simulation results (c_bus = 0.3, c_conf = 1.0)
+==============================================================================
+policy        semantics   arrivals  conflicts   bus  total_cost  mean_cost
+------------------------------------------------------------------------------
+fcfs_no_bus   stack            114         23     0     23.0000     0.2018
+fcfs_no_bus   bus              114         23    23     29.9000     0.2623
+smdp          stack            114          0    23      6.9000     0.0605
+smdp          bus              114          0    23      6.9000     0.0605
+historical    stack            114         14     0     14.0000     0.1228
+historical    bus              114         14    14     18.2000     0.1596
